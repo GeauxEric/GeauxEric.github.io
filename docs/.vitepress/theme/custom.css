@@ -92,3 +92,21 @@
   font-size: 12px;
   padding: 1px 4px;
 }
+
+/* Prevent VitePress .vp-doc paragraph styles (margin: 16px 0; line-height: 28px)
+   from inflating Mermaid v11 <foreignObject> HTML labels after layout measurement,
+   which otherwise clips the bottom lines of node and edge labels. */
+#VPContent .vp-doc .mermaid {
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+#VPContent .vp-doc .mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+#VPContent .vp-doc .mermaid p {
+  margin: 0;
+  line-height: inherit;
+}
