@@ -1,0 +1,94 @@
+/* Widen the documentation content column across the site so architecture
+   diagrams, code blocks, and comparison tables have room to breathe.
+   Prefixed with #VPContent to override VitePress VPDoc.vue <style scoped> specificity. */
+
+:root {
+  --vp-layout-max-width: 1600px;
+}
+
+@media (min-width: 960px) {
+  #VPContent .VPDoc:not(.has-sidebar) .container {
+    max-width: 1440px;
+  }
+
+  #VPContent .VPDoc:not(.has-sidebar) .content {
+    max-width: 1140px;
+  }
+}
+
+#VPContent .VPDoc .content-container,
+#VPContent .VPDoc.has-aside .content-container {
+  max-width: 1080px;
+}
+
+/* Clean, scannable wide tables (with sticky first column on narrow screens) */
+#VPContent .vp-doc .wide-table {
+  margin: 20px 0;
+  overflow-x: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+}
+
+#VPContent .vp-doc .wide-table table {
+  display: table;
+  width: 100%;
+  min-width: 860px;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#VPContent .vp-doc .wide-table th,
+#VPContent .vp-doc .wide-table td {
+  border: 0;
+  border-right: 1px solid var(--vp-c-divider);
+  border-bottom: 1px solid var(--vp-c-divider);
+  padding: 10px 12px;
+  vertical-align: top;
+  text-align: left;
+}
+
+#VPContent .vp-doc .wide-table th:last-child,
+#VPContent .vp-doc .wide-table td:last-child {
+  border-right: 0;
+}
+
+#VPContent .vp-doc .wide-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+#VPContent .vp-doc .wide-table thead th {
+  background: var(--vp-c-bg-soft);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#VPContent .vp-doc .wide-table tbody tr:nth-child(2n) td {
+  background: var(--vp-c-bg-soft);
+}
+
+#VPContent .vp-doc .wide-table tbody tr:nth-child(2n + 1) td {
+  background: var(--vp-c-bg);
+}
+
+#VPContent .vp-doc .wide-table th:first-child,
+#VPContent .vp-doc .wide-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  min-width: 165px;
+  max-width: 195px;
+  box-shadow: 2px 0 6px -2px rgba(0, 0, 0, 0.08);
+}
+
+#VPContent .vp-doc .wide-table thead th:first-child {
+  z-index: 3;
+}
+
+#VPContent .vp-doc .wide-table code {
+  font-size: 12px;
+  padding: 1px 4px;
+}
