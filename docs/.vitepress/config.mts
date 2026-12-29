@@ -9,7 +9,7 @@ const config = withMermaid(
   defineConfig({
     base,
     lang: 'en-US',
-    title: "Eric's Notes",
+    title: 'Eric Writes',
     description:
       'Personal engineering notes on AI systems, robotics, autonomous driving, and infrastructure.',
     cleanUrls: true,
