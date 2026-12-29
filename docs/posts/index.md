@@ -1,10 +1,10 @@
 # Posts
 
-No posts published yet. See the [series plan](/series) for what is coming.
+No posts published yet.
 
 ## Drafts
 
-- [Why serving robot policies is a hard problem](./2026-12-26-why-serving-robot-policies-is-hard)
+- [Do we need an inference engine for robotics?](./2026-12-29-do-we-need-an-inference-engine-for-robotics)
 
 <!-- Add each post here as it is published, newest first:
 - 2027-01-05 · [Serving a robot policy is not serving an LLM](./2027-01-05-robot-policy-vs-llm-serving)

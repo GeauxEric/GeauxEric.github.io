@@ -5,7 +5,6 @@ A blog series on learning and contributing to robot-policy (Vision-Language-Acti
 
 - Site: VitePress, deployed to GitHub Pages by `.github/workflows/deploy.yml`
 - Posts: `docs/posts/`
-- Plan: `docs/series.md`
 - How to write a post: `WRITING_TEMPLATE.md`
 
 ## Run locally

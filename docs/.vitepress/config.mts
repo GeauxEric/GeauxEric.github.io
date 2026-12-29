@@ -9,9 +9,9 @@ const config = withMermaid(
   defineConfig({
     base,
     lang: 'en-US',
-    title: 'SGLang Robotics Notes',
+    title: "Eric's Notes",
     description:
-      'What it takes to serve Vision-Language-Action (VLA) policies to real robots, explored through SGLang.',
+      'Personal engineering notes on AI systems, robotics, autonomous driving, and infrastructure.',
     cleanUrls: true,
     lastUpdated: true,
     markdown: {
@@ -24,7 +24,6 @@ const config = withMermaid(
       nav: [
         { text: 'Home', link: '/' },
         { text: 'Posts', link: '/posts/' },
-        { text: 'Series plan', link: '/series' },
       ],
       sidebar: {
         '/posts/': [
