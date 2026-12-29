@@ -1,11 +1,11 @@
-# SGLang Robotics Notes
+# Eric Writes
 
-A blog series on learning and contributing to robot-policy (Vision-Language-Action) serving in
-[SGLang](https://github.com/sgl-project/sglang).
+Personal engineering blog on AI, autonomous driving, robotics, and infrastructure.
 
 - Site: VitePress, deployed to GitHub Pages by `.github/workflows/deploy.yml`
 - Posts: `docs/posts/`
-- How to write a post: `WRITING_TEMPLATE.md`
+- Working notes: `docs/notes/`
+- Writing guidelines: `WRITING_TEMPLATE.md`
 
 ## Run locally
 
@@ -14,7 +14,7 @@ pnpm install
 pnpm dev
 ```
 
-Then open the URL it prints (by default `http://localhost:5173/sglang-robotics-notes/`).
+Then open the URL it prints (by default `http://localhost:5173/`).
 
 ## Build
 
@@ -23,4 +23,4 @@ pnpm build
 pnpm preview
 ```
 
-Set `BASE=/` when serving from a custom domain instead of `<user>.github.io/sglang-robotics-notes/`.
+Live site: <https://geauxeric.github.io/>

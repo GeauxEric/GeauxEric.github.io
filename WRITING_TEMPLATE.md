@@ -8,7 +8,7 @@ Posts live in `docs/posts/`, named `YYYY-MM-DD-short-slug.md`. Start each with:
 ---
 title: Serving a robot policy is not serving an LLM
 date: 2027-01-05
-tags: [vla, sglang, serving]
+tags: [ai, systems, serving]
 status: draft            # draft | published
 ---
 ```
@@ -36,8 +36,8 @@ A brief, plain signpost of the sections that follow.
 
 ## Rules
 
-- **Write for a broad audience.** Assume readers know Python and basic ML, but not robotics or
-  SGLang internals. Expand acronyms and define unavoidable jargon (PID, VLA, action chunk, flow
+- **Write for a broad audience.** Assume readers know Python and basic ML, but not domain- or
+  codebase-specific internals. Expand acronyms and define unavoidable jargon (PID, VLA, action chunk, flow
   matching, RTC) the first time they appear. Prefer plain words over unnecessary domain jargon,
   acronyms, or single-letter variables (for example, *multi-robot setups* instead of *workcells*,
   *deadline scheduling* instead of *EDF*, and *4-step request* instead of *`K = 4`*), and avoid
@@ -62,7 +62,7 @@ A brief, plain signpost of the sections that follow.
   rather than pasting implementation code. Each section should make sense without opening external
   links; code links are evidence, not the explanation.
 - **Pin code links to a commit**, never to `main`, for example
-  `https://github.com/sgl-project/sglang/blob/<sha>/python/sglang/...#L229`. Paths in SGLang move.
+  `https://github.com/<org>/<repo>/blob/<sha>/path/to/file.py#L229`. Paths in active repos move.
 - **Separate measured from read.** Mark which claims come from running something and which come
   from reading code. Every number names its hardware, model, checkpoint revision and settings.
 - **Point to surveys instead of re-summarizing background.** Don't write our own mini-histories or

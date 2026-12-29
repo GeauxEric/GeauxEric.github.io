@@ -2,8 +2,8 @@ import markdownItFootnote from 'markdown-it-footnote'
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 
-// GitHub Pages serves the site from /<repo>/. Set BASE=/ for a custom domain.
-const base = process.env.BASE ?? '/sglang-robotics-notes/'
+// Served from https://geauxeric.github.io/. Override with BASE if needed.
+const base = process.env.BASE ?? '/'
 
 const config = withMermaid(
   defineConfig({
@@ -36,7 +36,7 @@ const config = withMermaid(
       outline: [2, 3],
       search: { provider: 'local' },
       socialLinks: [
-        { icon: 'github', link: 'https://github.com/sgl-project/sglang' },
+        { icon: 'github', link: 'https://github.com/GeauxEric' },
       ],
     },
   }),
