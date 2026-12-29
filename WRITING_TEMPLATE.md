@@ -27,9 +27,9 @@ Concise findings bullets (3–5 short bullets, doubling as the TL;DR).
 
 A brief, plain signpost of the sections that follow.
 
-## 1 ...
+## Section heading (unnumbered)
 
-## 2 ...
+## Next section heading
 
 ## References
 ```
@@ -37,15 +37,27 @@ A brief, plain signpost of the sections that follow.
 ## Rules
 
 - **Write for a broad audience.** Assume readers know Python and basic ML, but not robotics or
-  SGLang internals. Expand acronyms and define jargon (PID, VLA, action chunk, flow matching, RTC)
-  the first time they appear, and avoid introducing one-off acronyms you never reuse.
+  SGLang internals. Expand acronyms and define unavoidable jargon (PID, VLA, action chunk, flow
+  matching, RTC) the first time they appear. Prefer plain words over unnecessary domain jargon,
+  acronyms, or single-letter variables (for example, *multi-robot setups* instead of *workcells*,
+  *deadline scheduling* instead of *EDF*, and *4-step request* instead of *`K = 4`*), and avoid
+  introducing one-off acronyms you never reuse.
 - **Follow *The Elements of Style*.** Omit needless words. Keep sentences short—one idea per
   sentence, no long chained clauses or stacked modifiers. Prefer the active voice, definite
   statements, concrete terms, and parallel structure—including conceptual parallelism (pair terms at
   the same abstraction level, such as *denoising or flow-matching* rather than *denoising or ODE*).
-- **Be literal and skip incidental noise.** Avoid loose metaphors or compressed shorthand (`flat`,
-  `model churn`, `solo onboard robots`). Drop minor details (such as parameter defaults) that do not
+  Avoid bare pronouns (`this`, `that`, `it`) when the antecedent could be ambiguous—pair them with
+  a concrete noun (for example, *that goal* instead of *that*).
+- **Be literal and skip incidental noise.** Avoid loose metaphors, fuzzy shorthand, or compressed
+  labels (`flat`, `model churn`, `solo onboard robots`, `one token schema` instead of *one
+  token-in, token-out interface*). Keep names and phrasing consistent across the post (do not switch
+  between `S2/S1` and `Stage 0/Stage 1`, and check for duplicates when refining a phrase), lead each
+  bullet with its exact claim, and drop minor details (such as parameter defaults) that do not
   advance the argument.
+- **Start every section with a concise takeaway.** Open each section and subsection with 1–2 short
+  sentences stating its main conclusion before diving into supporting bullets or details. Frame each
+  problem generically first; use a specific model only as a concrete example, not as the general
+  cause.
 - **No real code—pseudocode is fine.** Explain ideas in prose, diagrams, and short pseudocode
   rather than pasting implementation code. Each section should make sense without opening external
   links; code links are evidence, not the explanation.

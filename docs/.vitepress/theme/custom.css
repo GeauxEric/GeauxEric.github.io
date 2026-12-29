@@ -110,3 +110,27 @@
   margin: 0;
   line-height: inherit;
 }
+
+/* Permalink anchors on individual bullet points */
+#VPContent .vp-doc .point-anchor {
+  scroll-margin-top: calc(var(--vp-nav-height) + 24px);
+}
+
+#VPContent .vp-doc .point-anchor:target {
+  background: var(--vp-c-brand-soft);
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+
+#VPContent .vp-doc .point-link {
+  margin-left: 4px;
+  opacity: 0;
+  text-decoration: none;
+  color: var(--vp-c-brand-1);
+  transition: opacity 0.2s;
+}
+
+#VPContent .vp-doc li:hover .point-link,
+#VPContent .vp-doc .point-link:focus {
+  opacity: 1;
+}
